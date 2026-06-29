@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw
+    catalog: kamal
+    schema: my_database
+
+    tables:
+      - name: customers
+      - name: products
+      - name: stores
+      - name: orders
+      - name: order_details
